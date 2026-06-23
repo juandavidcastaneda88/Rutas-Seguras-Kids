@@ -1,0 +1,11 @@
+
+body{font-family:Arial,sans-serif;background:#f4f4f4;padding:20px}
+.container{max-width:800px;margin:auto;background:#fff;padding:20px;border-radius:10px}
+.formulario{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;margin-bottom:20px}
+input,select,button{padding:10px}
+ul{list-style:none;padding:0}
+li{margin:8px 0;padding:12px;border-radius:8px;color:#fff;display:flex;justify-content:space-between;align-items:center}
+.norte{background:#1e88e5}
+.sur{background:#43a047}
+.centro{background:#fb8c00}
+.acciones button{margin-left:5px;color:#000}
